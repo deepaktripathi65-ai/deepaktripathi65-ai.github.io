@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepak Tripathi | DevOps Portfolio</title>
+
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f0f7f4;color:#173b36}
+nav{background:#073b36;padding:18px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;display:inline-block;font-weight:bold}
+nav a:hover{color:#b9f67c}
+.hero{
+min-height:90vh;
+background:linear-gradient(90deg,#062d2bd9,#062d2b55),
+url('images/nature.jpg') center/cover;
+display:flex;flex-direction:column;justify-content:center;
+align-items:center;text-align:center;color:white;padding:35px
+}
+.hero h1{font-size:clamp(40px,7vw,85px);margin:0}
+.hero h2{font-size:clamp(20px,3vw,32px);color:#c3f99c}
+.hero p{font-size:18px;max-width:720px;line-height:1.7}
+.btn{display:inline-block;padding:14px 24px;border-radius:8px;
+background:#c3f99c;color:#123c32;text-decoration:none;
+font-weight:bold;margin:8px;border:none;cursor:pointer}
+.btn:hover{background:#fff}
+section.content{max-width:1150px;margin:auto;padding:55px 22px}
+.title{text-align:center;font-size:36px;color:#126b5a;margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:white;padding:26px;border-radius:14px;
+box-shadow:0 5px 18px #00000015;border-top:5px solid #14a085;
+transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card:nth-child(3n+2){border-color:#ef9b35}
+.card:nth-child(3n+3){border-color:#478be8}
+.card h3{color:#176854}
+.card p{line-height:1.7}
+.timeline{border-left:4px solid #169e7d;margin-left:15px;padding-left:25px}
+.event{background:white;margin-bottom:22px;padding:22px;border-radius:10px}
+.event h3{color:#127a68;margin-top:0}
+.resume{background:white;padding:30px;border-radius:15px;
+box-shadow:0 5px 20px #00000015}
+.resume h3{color:#147d64;border-bottom:2px solid #dcece5;padding-bottom:9px}
+.resume p,.resume li{line-height:1.7}
+.job{padding:15px 0;border-bottom:1px solid #ddd}
+footer{text-align:center;background:#073b36;color:white;padding:35px 20px}
+footer a{color:#c3f99c}
+@media print{
+nav,.hero,#about,#skills,#journey,#projects,footer,.btn{display:none!important}
+#resume{padding:0}
+.resume{box-shadow:none;padding:0}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#journey">Journey</a>
+<a href="#projects">Projects</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>Deepak Tripathi</h1>
+<h2>IT Infrastructure | AWS Cloud | DevOps</h2>
+
+<p>
+An IT Infrastructure and Support Professional with
+15+ years of experience, transitioning into AWS Cloud
+and DevOps through hands-on learning and practical projects.
+</p>
+
+<div>
+<a class="btn" href="#resume">View My Resume</a>
+<a class="btn" href="#projects">Explore My Projects</a>
+</div>
+</section>
+
+<section class="content" id="about">
+<h2 class="title">About Me</h2>
+
+<div class="card">
+<p>
+I am an IT Infrastructure and Support Professional
+based in Varanasi, Uttar Pradesh, India.
+My professional background includes technical support,
+system administration, branch IT operations and
+hardware and software troubleshooting.
+</p>
+
+<p>
+I am currently building my career in AWS Cloud and
+DevOps by practicing cloud infrastructure, Linux,
+CI/CD pipelines, containerization, infrastructure
+automation and Kubernetes.
+</p>
+</div>
+</section>
+
+<section class="content" id="skills">
+<h2 class="title">My Technical Skills</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>☁️ AWS Cloud</h3>
+<p>EC2, S3, IAM, VPC, EBS, Route 53, Security Groups,
+Route Tables and AWS CLI.</p>
+</div>
+
+<div class="card">
+<h3>🐧 Linux</h3>
+<p>Ubuntu, Amazon Linux, User Management,
+File Permissions, Shell Commands and System Administration.</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Jenkins CI/CD</h3>
+<p>Freestyle Jobs, Declarative Pipelines,
+Jenkins Agents, GitHub Webhooks and Automated Deployment.</p>
+</div>
+
+<div class="card">
+<h3>🐳 Docker</h3>
+<p>Docker Images, Containers, Dockerfile,
+Docker Compose, Volumes and Networking.</p>
+</div>
+
+<div class="card">
+<h3>☸️ Kubernetes</h3>
+<p>Pods, Deployments, ReplicaSets, Scaling,
+StorageClass, PV, PVC, YAML and kubectl.</p>
+</div>
+
+<div class="card">
+<h3>🏗️ Terraform</h3>
+<p>Infrastructure as Code, AWS Provider,
+EC2, S3, Security Groups, Plan, Apply and Destroy.</p>
+</div>
+
+<div class="card">
+<h3>🔧 Git & GitHub</h3>
+<p>Repositories, Version Control, Commits,
+Push, Pull and CI/CD Integration.</p>
+</div>
+
+<div class="card">
+<h3>💻 IT Infrastructure</h3>
+<p>Windows, Technical Support, Network Troubleshooting,
+System Administration and IT Operations.</p>
+</div>
+
+</div>
+</section>
+
+<section class="content" id="journey">
+
+<h2 class="title">My DevOps Journey</h2>
+
+<div class="timeline">
+
+<div class="event">
+<h3>IT Infrastructure Foundation</h3>
+<p>Built 15+ years of experience in IT support, system
+administration and infrastructure operations.</p>
+</div>
+
+<div class="event">
+<h3>Linux Administration</h3>
+<p>Practiced Linux commands, users, permissions,
+process management, networking and services.</p>
+</div>
+
+<div class="event">
+<h3>AWS Cloud Computing</h3>
+<p>Practiced EC2, IAM, VPC, S3, EBS,
+Snap­shots, Security Groups and AWS CLI.</p>
+</div>
+
+<div class="event">
+<h3>Docker Containerization</h3>
+<p>Built custom Docker images and deployed websites
+using Apache and Nginx containers.</p>
+</div>
+
+<div class="event">
+<h3>Jenkins CI/CD Automation</h3>
+<p>Created automated build and deployment pipelines
+with GitHub push triggers and Jenkins agents.</p>
+</div>
+
+<div class="event">
+<h3>Terraform Infrastructure Automation</h3>
+<p>Provisioned AWS infrastructure using Terraform
+and practiced infrastructure lifecycle management.</p>
+</div>
+
+<div class="event">
+<h3>Kubernetes Orchestration</h3>
+<p>Practiced clusters, pods, deployments,
+ReplicaSets, scaling and persistent storage.</p>
+</div>
+
+<div class="event">
+<h3>Route 53 & Portfolio Deployment</h3>
+<p>Configured a public hosted zone and created an
+EC2 web server. Connected the custom domain using DNS and enabled HTTPS with Let's Encrypt.</p>
+</div>
+
+</div>
+</section>
+
+<section class="content" id="projects">
+
+<h2 class="title">My DevOps Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Triveni Jenkins CI/CD</h3>
+<p>GitHub to Jenkins Freestyle Job to Apache Web Server
+with automated deployment and HTTP verification.</p>
+</div>
+
+<div class="card">
+<h3>Sunrise Docker Pipeline</h3>
+<p>Automated Docker image build, container deployment
+and HTTP smoke testing through Jenkins.</p>
+</div>
+
+<div class="card">
+<h3>Docker Website Deployment</h3>
+<p>Containerized a website using Nginx and automated
+its deployment with Jenkins.</p>
+</div>
+
+<div class="card">
+<h3>AWS Terraform Project</h3>
+<p>Provisioned EC2 instances, S3 buckets and
+security groups using Infrastructure as Code.</p>
+</div>
+
+<div class="card">
+<h3>Kubernetes Cluster Lab</h3>
+<p>Created pods, deployments, ReplicaSets,
+scaling and PV/PVC storage configurations.</p>
+</div>
+
+<div class="card">
+<h3>AWS S3 and IAM Projects</h3>
+<p>Practiced replication, versioning, IAM roles
+and EC2 access to S3 using IAM permissions.</p>
+</div>
+
+<div class="card">
+<h3>Route 53 Portfolio</h3>
+<p>Built and deployed a personal DevOps portfolio using
+AWS EC2, Apache and Route 53.</p>
+</div>
+
+</div>
+
+<div style="text-align:center;margin-top:25px">
+<a class="btn" href="https://github.com/deepaktripathi65-ai">
+View My GitHub Projects
+</a>
+</div>
+
+</section>
+
+<section class="content" id="resume">
+
+<h2 class="title">Professional Resume</h2>
+
+<div class="resume">
+
+<h1>Deepak Tripathi</h1>
+
+<p>
+IT Infrastructure & Support Professional |
+AWS / DevOps Career Transition
+<br>Varanasi, Uttar Pradesh, India
+</p>
+
+<h3>Professional Summary</h3>
+
+<p>
+IT professional with over 15 years of experience in
+technical support, IT infrastructure, system administration
+and branch IT operations. Hands-on DevOps training
+in AWS, Linux, Jenkins, Docker, Terraform and Kubernetes.
+</p>
+
+<h3>Professional Experience</h3>
+
+<div class="job">
+<strong>IT Assistant Manager</strong>
+<p>NOCPL, Varanasi | January 2021 - Present</p>
+<p>Branch IT operations, application support,
+system troubleshooting, user management,
+IT inventory and infrastructure setup.</p>
+</div>
+
+<div class="job">
+<strong>IT Executive</strong>
+<p>Midland Microfinance | June 2019 - January 2021</p>
+<p>Technical support, hardware maintenance,
+system configuration and branch IT support.</p>
+</div>
+
+<div class="job">
+<strong>Smart Class Coordinator</strong>
+<p>D.S. Digital | March 2017 - April 2019</p>
+</div>
+
+<div class="job">
+<strong>Smart Class Coordinator</strong>
+<p>Educomp Solutions | October 2011 - May 2016</p>
+</div>
+
+<div class="job">
+<strong>Computer Lab Instructor</strong>
+<p>Aptech Computer Education | April 2010 - August 2011</p>
+</div>
+
+<h3>Education</h3>
+<p>Bachelor of Arts (B.A.) - 2005</p>
+
+<h3>Career Objective</h3>
+<p>Seeking opportunities as a Junior DevOps Engineer,
+AWS Cloud Support Engineer or Infrastructure Engineer.</p>
+
+<h3>Languages</h3>
+<p>Hindi and English</p>
+
+<button class="btn" onclick="window.print()">
+Print / Save Resume as PDF
+</button>
+
+</div>
+</section>
+
+<footer id="contact">
+
+<h2>Let's Connect</h2>
+
+<p>Open to Cloud, DevOps and IT Infrastructure Opportunities</p>
+
+<a class="btn" href="https://github.com/deepaktripathi65-ai">
+GitHub
+</a>
+
+<a class="btn"
+href="https://www.linkedin.com/in/deepak-tripathi-a8a2ba68">
+LinkedIn
+</a>
+
+<p>Originally deployed on AWS EC2 | Apache | Route 53</p>
+<p>Nature photograph: <a href="https://www.pexels.com/photo/green-mountains-and-lake-530736/">Pexels</a></p>
+<p>© 2026 Deepak Tripathi</p>
+
+</footer>
+
+</body>
+</html>
+
