@@ -95,9 +95,9 @@ No public SSH inbound rule is needed for the web application. Use Session Manage
 7. Deploy an internet-facing ALB into both public subnets, attach ALB-SG and point the HTTP:80 listener at my-Web-TG.
 8. Wait for the ALB to be active and verify target health. Open the ALB DNS name using HTTP.
 
-## Verified test results
+## Test results
 
-The following results are from the actual WSL terminal tests during the lab. Replace the placeholder with your own ALB DNS name before running commands.
+The load distribution and failover results below are from actual WSL terminal tests during the lab. Recovery is confirmed by the lab operator; a separate command transcript was not supplied. Replace the placeholder with your own ALB DNS name before running commands.
 
 ### Load distribution — both instances running
 
@@ -144,7 +144,7 @@ The remaining server successfully handled the follow-up sample of 20 requests. T
 | Public ALB website access | Passed |
 | Both targets served requests | Passed |
 | Single-instance failover after health transition | Passed |
-| Recovery after restarting WebServer-1 | Not yet recorded |
+| Recovery after restarting WebServer-1 | Passed (operator-confirmed) |
 
 ## Troubleshooting lesson
 
